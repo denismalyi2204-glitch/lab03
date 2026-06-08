@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.10)
+project(solver)
+add_subdirectory(formatter_ex_lib)
+add_subdirectory(solver_lib)
+add_executable(solver solver.cpp)
+target_link_libraries(solver PRIVATE formatter_ex solver_lib)
+set_target_properties(solver PROPERTIES CXX_STANDARD 11)
